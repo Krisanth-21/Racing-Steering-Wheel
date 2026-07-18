@@ -9,6 +9,8 @@ A computer vision-based virtual steering wheel that lets you control any racing 
 By tracking your hand movements with MediaPipe and mapping them to keyboard inputs (left and right arrow keys), this script acts as an emulator for a physical steering wheel.
 
 ---
+## Output 
+<img width="988" height="790" alt="image" src="https://github.com/user-attachments/assets/99790134-d348-4084-89d9-9f13eab03206" />
 
 ## 🚀 Features
 
